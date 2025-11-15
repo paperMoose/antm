@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """
 PDF Parser Script
 Extracts main body text (as markdown), numerical tables, and images from PDF files.
@@ -8,7 +7,7 @@ import argparse
 import os
 import sys
 from pathlib import Path
-import fitz  # PyMuPDF
+import pymupdf as fitz  # PyMuPDF
 import pdfplumber
 from typing import List, Dict, Tuple
 import re
